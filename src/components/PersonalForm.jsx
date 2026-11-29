@@ -3,7 +3,7 @@ const fields = [
   { name: 'title', label: 'Professional title',type: 'text', placeholder: 'Software developer' },
   { name: 'email', label: 'Email', type: 'email', placeholder: 'berna@email.com', autocomplete: 'email' },
   { name: 'phone', label: 'Phone', type: 'tel', placeholder: '(+251) 912-345-678', autocomplete: 'tel' },
-  { name: 'location', label: 'Location', type: 'text', placeholder: 'City, Country' },
+  { name: 'location', label: 'Location', type: 'text', placeholder: 'City, Country'},
   { name: 'linkedin', label: 'LinkedIn', type: 'url', placeholder: 'https://linkedin.com/in/you' },
   { name: 'github', label: 'GitHub', type: 'url', placeholder: 'https://github.com/you' },
 ]
