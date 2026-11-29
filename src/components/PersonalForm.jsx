@@ -1,37 +1,42 @@
-function PersonalForm({personal, onChange}){
-    return (
-        <form>
-            <label>Name<input type = "text" name ="name" 
-            value={personal.name}
-            onChange={onChange}/>
-            </label>
-<br></br>
-            <label>Email<input type = "email" name ="email" 
-            value={personal.email}
-            onChange={onChange}/>
-            </label>
-<br></br>
-            <label>Phone<input type ="tel" name ="phone" 
-            value={personal.phone}
-            onChange={onChange}/>
-            </label>
-<br></br>
-          <label>Location<input type ="text" name ="location" 
-            value={personal.location}
-            onChange={onChange}/>
-            </label>
-<br></br>
-          <label>Linkedin<input type ="url" name ="linkedin" 
-            value={personal.linkedin}
-            onChange={onChange}/>
-            </label>
-<br></br>
-          <label>Github<input type ="url" name ="github" 
-            value={personal.github}
-            onChange={onChange}/>
-            </label>
-        </form>
+const fields = [
+  { name: 'name', label: 'Full name', type:'text', placeholder: 'Berna', autocomplete: 'name' },
+  { name: 'title', label: 'Professional title',type: 'text', placeholder: 'Software developer' },
+  { name: 'email', label: 'Email', type: 'email', placeholder: 'berna@email.com', autocomplete: 'email' },
+  { name: 'phone', label: 'Phone', type: 'tel', placeholder: '(+251) 912-345-678', autocomplete: 'tel' },
+  { name: 'location', label: 'Location', type: 'text', placeholder: 'City, Country' },
+  { name: 'linkedin', label: 'LinkedIn', type: 'url', placeholder: 'https://linkedin.com/in/you' },
+  { name: 'github', label: 'GitHub', type: 'url', placeholder: 'https://github.com/you' },
+]
 
-    )
+function PersonalForm({ personal, onChange }) {
+  return (
+    <section className="card">
+      <div className="card-heading">
+        <div>
+          <h2>Personal details</h2>
+        </div>
+      </div>
+      <div className="field-grid">
+        {fields.map((field) => {
+          const id = `personal-${field.name}`
+          return (
+            <label className="field" htmlFor={id} key={field.name}>
+              {field.label}
+              <input
+                autoComplete={field.autocomplete}
+                id={id}
+                name={field.name}
+                onChange={onChange}
+                placeholder={field.placeholder}
+                type={field.type}
+                value={personal[field.name]}
+              />
+            </label>
+          )
+        })}
+      </div>
+    </section>
+  )
 }
+
 export default PersonalForm
