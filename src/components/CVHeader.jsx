@@ -19,21 +19,18 @@ function CVHeader({ personal }) {
             <a href={`mailto:${personal.email}`}>{personal.email}</a>
           </span>
         )}
-
         {personal.phone && (
           <span className="cv-contact-item">
             <FaPhone className="cv-contact-icon" />
             <a href={`tel:${personal.phone}`}>{personal.phone}</a>
           </span>
         )}
-
         {personal.location && (
           <span className="cv-contact-item">
             <FaLocationDot className="cv-contact-icon" />
             <span>{personal.location}</span>
           </span>
         )}
-
         {personal.linkedin && (
           <span className="cv-contact-item">
             <FaLinkedin className="cv-contact-icon" />
@@ -46,7 +43,6 @@ function CVHeader({ personal }) {
             </a>
           </span>
         )}
-
         {personal.github && (
           <span className="cv-contact-item">
             <FaGithub className="cv-contact-icon" />
