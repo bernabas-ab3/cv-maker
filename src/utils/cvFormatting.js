@@ -12,7 +12,6 @@ const MONTHS = {
   '11': 'Nov',
   '12': 'Dec',
 }
-
 function formatMonth(value) {
   if (!value) return ''
 
