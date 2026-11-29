@@ -1,3 +1,5 @@
+import '../styles/CVSkills.css'
+
 function CVSkills({ skills }) {
   if (skills.length === 0) return null
 

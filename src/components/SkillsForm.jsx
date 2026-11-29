@@ -1,6 +1,8 @@
 import { useState } from 'react'
 import { FaXmark } from 'react-icons/fa6'
 
+import '../styles/SkillsForm.css'
+
 function SkillsForm({ skills, onAdd, onRemove }) {
   const [skillDraft, setSkillDraft] = useState('')
 

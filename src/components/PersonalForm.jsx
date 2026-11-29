@@ -4,9 +4,11 @@ const fields = [
   { name: 'email', label: 'Email', type: 'email', placeholder: 'berna@email.com', autocomplete: 'email' },
   { name: 'phone', label: 'Phone', type: 'tel', placeholder: '(+251) 912-345-678', autocomplete: 'tel' },
   { name: 'location', label: 'Location', type: 'text', placeholder: 'City, Country'},
-  { name: 'linkedin', label: 'LinkedIn', type: 'url', placeholder: 'https://linkedin.com/in/you' },
-  { name: 'github', label: 'GitHub', type: 'url', placeholder: 'https://github.com/you' },
+  { name: 'linkedin', label: 'LinkedIn', type: 'url', placeholder: 'bernabas-ab3/82383' },
+  { name: 'github', label: 'GitHub', type: 'url', placeholder: 'bernabas-ab3' },
 ]
+
+import '../styles/PersonalForm.css'
 
 function PersonalForm({ personal, onChange }) {
   return (

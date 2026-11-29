@@ -6,6 +6,8 @@ import {
   FaPhone,
 } from 'react-icons/fa6'
 
+import '../styles/CVHeader.css'
+
 function CVHeader({ personal }) {
   return (
     <header className="cv-header">
